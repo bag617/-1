@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Жанна Фриске - Память</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Merriweather:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- HERO BLOCK -->
+    <section class="hero" id="hero">
+        <div class="hero-background" id="parallax-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-portrait" data-aos="fade-up" data-aos-duration="1000">
+                <img src="./360.webp" alt="Portrait" class="portrait-img">
+            </div>
+            <h1 class="hero-name" data-aos="fade-up" data-aos-duration="1200" data-aos-delay="200">
+                Жанна Фриске
+            </h1>
+            <p class="hero-dates" data-aos="fade-up" data-aos-duration="1200" data-aos-delay="400">
+                08.07.1974 — 15.06.2015
+            </p>
+            <p class="hero-subtitle" data-aos="fade-up" data-aos-duration="1200" data-aos-delay="600">
+                Звезда, которая озарила наши сердца светом красоты и таланта
+            </p>
+        </div>
+        <div class="scroll-indicator" data-aos="fade-in" data-aos-delay="800">
+            <span>Scroll to explore</span>
+            <div class="arrow"></div>
+        </div>
+    </section>
+
+    <!-- BIOGRAPHY SECTION -->
+    <section class="biography" id="biography">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Её История</h2>
+            <div class="biography-content" data-aos="fade-up" data-aos-duration="800">
+                <p>Жанна Фриске стала одной из самых узнаваемых и светлых фигур российской популярной культуры начала XXI века. Её путь начался не с расчёта на славу, а с естественной притягательности — спокойной уверенности, открытого взгляда и редкого умения быть собой без маски. Музыкальное образование и работа в танцевальных коллективах сформировали сценическую свободу, которая позже стала её главным отличием.</p>
+                
+                <p>Широкая известность пришла с участием в группе «Блестящие», где Фриске быстро выделилась не внешним эффектом, а внутренней собранностью и харизмой. Со временем она выбрала самостоятельный путь и успешно реализовалась как сольная артистка, доказав, что популярность может сочетаться с профессиональной дисциплиной и вкусом. Её песни стали частью времени, а образ — символом женственности без агрессии и напора.</p>
+                
+                <p>Параллельно Жанна работала в кино и на телевидении. Роли в фильмах и участие в крупных телепроектах расширили её творческий диапазон и закрепили статус универсальной артистки. Эти достижения — музыкальные премии, высокие рейтинги, зрительская любовь — были не случайными, а результатом умения держать баланс между сценой и человеком за её пределами.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PHOTO GALLERY -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Photo Gallery</h2>
+            <div class="gallery-grid" data-aos="fade-up">
+                <div class="gallery-item" data-aos="zoom-in" data-aos-duration="600">
+                    <img src="./360.webp" alt="Gallery Image 1" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <button class="lightbox-trigger" onclick="openLightbox(0)">View</button>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="100">
+                    <img src="./41b5986bd68e7c67e7bb2063d2a06228.jpg" alt="Gallery Image 2" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <button class="lightbox-trigger" onclick="openLightbox(1)">View</button>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="200">
+                    <img src="./images (1).jpg" alt="Gallery Image 3" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <button class="lightbox-trigger" onclick="openLightbox(2)">View</button>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="300">
+                    <img src="./images.jpg" alt="Gallery Image 4" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <button class="lightbox-trigger" onclick="openLightbox(3)">View</button>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="400">
+                    <img src="./IMG_20230422_142756.jpg" alt="Gallery Image 5" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <button class="lightbox-trigger" onclick="openLightbox(4)">View</button>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="500">
+                    <img src="./wr-960.webp" alt="Gallery Image 6" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <button class="lightbox-trigger" onclick="openLightbox(5)">View</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LIGHTBOX MODAL -->
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+        <img class="lightbox-img" src="" alt="Full Size Image">
+        <div class="lightbox-nav">
+            <button class="lightbox-prev" onclick="prevLightbox()">&#10094;</button>
+            <button class="lightbox-next" onclick="nextLightbox()">&#10095;</button>
+        </div>
+    </div>
+
+    <!-- TIMELINE SECTION -->
+    <section class="timeline" id="timeline">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Life Timeline</h2>
+            <div class="timeline-content">
+                <div class="timeline-item" data-aos="fade-up" data-aos-duration="600">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-box">
+                        <h3 class="timeline-year">1974</h3>
+                        <p class="timeline-title">Рождение</p>
+                        <p class="timeline-description">Жанна Владимировна Фриске родилась 8 июля 1974 года. С детства проявила талант к музыке и танцам.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-up" data-aos-duration="600" data-aos-delay="100">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-box">
+                        <h3 class="timeline-year">1990-е</h3>
+                        <p class="timeline-title">Начало карьеры</p>
+                        <p class="timeline-description">Работа в танцевальных коллективах и музыкальном образовании. Формирование сценической свободы и харизмы.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-up" data-aos-duration="600" data-aos-delay="200">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-box">
+                        <h3 class="timeline-year">2000-е</h3>
+                        <p class="timeline-title">Группа «Блестящие»</p>
+                        <p class="timeline-description">Широкая известность пришла благодаря участию в группе. Фриске выделилась внутренней собранностью и харизмой.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-up" data-aos-duration="600" data-aos-delay="300">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-box">
+                        <h3 class="timeline-year">2005-2010</h3>
+                        <p class="timeline-title">Сольная карьера</p>
+                        <p class="timeline-description">Успешная реализация как сольная артистка. Премии, высокие рейтинги и любовь зрителей. Работа в кино и телевидении.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-up" data-aos-duration="600" data-aos-delay="400">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-box">
+                        <h3 class="timeline-year">2010-2015</h3>
+                        <p class="timeline-title">Испытание болезнью</p>
+                        <p class="timeline-description">Сложный период, пройденный с редким достоинством. Поддержка зрителей и коллег, сохранение благодарности и тишины.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-up" data-aos-duration="600" data-aos-delay="500">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-box">
+                        <h3 class="timeline-year">15 июня 2015</h3>
+                        <p class="timeline-title">Уход в вечность</p>
+                        <p class="timeline-description">Жанна Фриске оставила светлый след в сердцах миллионов людей. Её наследие живёт в песнях, ролях и примере внутренней цельности.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MEMORIES SECTION -->
+    <section class="memories" id="memories">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Наследие в сердцах</h2>
+            <div class="memories-grid">
+                <div class="memory-card" data-aos="fade-up" data-aos-duration="600">
+                    <p class="memory-quote">«Жанна имела редкий дар делать каждого человека центром внимания. Её внутренняя цельность и честность вдохновляли всех вокруг.»</p>
+                    <p class="memory-author">— Коллеги по группе «Блестящие»</p>
+                </div>
+
+                <div class="memory-card" data-aos="fade-up" data-aos-duration="600" data-aos-delay="100">
+                    <p class="memory-quote">«Она проходила жизненные испытания с достоинством, не превращая личную боль в публичный жест. Это было истинное мужество.»</p>
+                    <p class="memory-author">— Близкие друзья</p>
+                </div>
+
+                <div class="memory-card" data-aos="fade-up" data-aos-duration="600" data-aos-delay="200">
+                    <p class="memory-quote">«Жанна показала, что популярность и профессиональная дисциплина, искренность и внешний успех — совместимы. Это редкий пример.»</p>
+                    <p class="memory-author">— Режиссёры и киноколлеги</p>
+                </div>
+
+                <div class="memory-card" data-aos="fade-up" data-aos-duration="600" data-aos-delay="300">
+                    <p class="memory-quote">«Её песни стали частью нашей жизни. Слушая их, мы вспоминаем не только красоту голоса, но и человека, который стоял на сцене.»</p>
+                    <p class="memory-author">— Поклонники и зрители</p>
+                </div>
+
+                <div class="memory-card" data-aos="fade-up" data-aos-duration="600" data-aos-delay="400">
+                    <p class="memory-quote">«Образ Жанны — символ женственности без агрессии, силы без напора. Она учила нас быть собой, не надевая маск.»</p>
+                    <p class="memory-author">— Критики и культурные деятели</p>
+                </div>
+
+                <div class="memory-card" data-aos="fade-up" data-aos-duration="600" data-aos-delay="500">
+                    <p class="memory-quote">«Жанна Фриске оставила светлый след в культуре России. Её наследие — не только песни и роли, но и пример человеческой честности.»</p>
+                    <p class="memory-author">— Российские артисты и общественность</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Память о Жанне Фриске. Создано с уважением и любовью.</p>
+            <p class="watermark">Мемориальная страница</p>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
