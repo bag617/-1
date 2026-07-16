@@ -41,18 +41,25 @@ let currentImageIndex = 0;
 function openLightbox(index) {
     const lightbox = document.getElementById('lightbox');
     const lightboxImg = document.querySelector('.lightbox-img');
-    
+
+    if (!lightbox || !lightboxImg) {
+        return;
+    }
+
     currentImageIndex = index;
     lightboxImg.src = lightboxImages[index];
     lightbox.classList.add('active');
     document.body.style.overflow = 'hidden';
-    
-    // Prevent scroll while lightbox is open
+
     document.addEventListener('keydown', handleLightboxKeyboard);
 }
 
 function closeLightbox() {
     const lightbox = document.getElementById('lightbox');
+    if (!lightbox) {
+        return;
+    }
+
     lightbox.classList.remove('active');
     document.body.style.overflow = 'auto';
     document.removeEventListener('keydown', handleLightboxKeyboard);
@@ -79,11 +86,15 @@ function handleLightboxKeyboard(e) {
 }
 
 // Close lightbox when clicking outside the image
-document.getElementById('lightbox').addEventListener('click', function(e) {
-    if (e.target === this) {
-        closeLightbox();
-    }
-});
+const lightboxModal = document.getElementById('lightbox');
+if (lightboxModal) {
+    lightboxModal.addEventListener('click', function(e) {
+        if (e.target === this) {
+            closeLightbox();
+        }
+    });
+}
+
 
 // ============================================
 // SMOOTH SCROLL ANCHOR NAVIGATION

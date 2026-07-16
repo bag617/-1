@@ -51,43 +51,53 @@
     <section class="gallery" id="gallery">
         <div class="container">
             <h2 class="section-title" data-aos="fade-up">Photo Gallery</h2>
-            <div class="gallery-grid" data-aos="fade-up">
-                <div class="gallery-item" data-aos="zoom-in" data-aos-duration="600">
-                    <img src="./360.webp" alt="Gallery Image 1" class="gallery-img">
-                    <div class="gallery-overlay">
-                        <button class="lightbox-trigger" onclick="openLightbox(0)">View</button>
+
+            <div class="gallery-controls" data-aos="fade-up">
+                <p class="gallery-hint">
+                    This gallery uses a masonry-style layout to present the photos as a balanced collage.
+                </p>
+            </div>
+
+            <div class="gallery-view gallery-view--masonry" id="galleryView">
+                <div class="gallery-grid" data-aos="fade-up">
+                    <div class="gallery-item" data-aos="zoom-in" data-aos-duration="600">
+                        <img src="./360.webp" alt="Gallery Image 1" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <button class="lightbox-trigger" type="button" onclick="openLightbox(0)">View</button>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="100">
+                        <img src="./41b5986bd68e7c67e7bb2063d2a06228.jpg" alt="Gallery Image 2" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <button class="lightbox-trigger" type="button" onclick="openLightbox(1)">View</button>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="200">
+                        <img src="./images (1).jpg" alt="Gallery Image 3" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <button class="lightbox-trigger" type="button" onclick="openLightbox(2)">View</button>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="300">
+                        <img src="./images.jpg" alt="Gallery Image 4" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <button class="lightbox-trigger" type="button" onclick="openLightbox(3)">View</button>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="400">
+                        <img src="./IMG_20230422_142756.jpg" alt="Gallery Image 5" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <button class="lightbox-trigger" type="button" onclick="openLightbox(4)">View</button>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="500">
+                        <img src="./wr-960.webp" alt="Gallery Image 6" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <button class="lightbox-trigger" type="button" onclick="openLightbox(5)">View</button>
+                        </div>
                     </div>
                 </div>
-                <div class="gallery-item" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="100">
-                    <img src="./41b5986bd68e7c67e7bb2063d2a06228.jpg" alt="Gallery Image 2" class="gallery-img">
-                    <div class="gallery-overlay">
-                        <button class="lightbox-trigger" onclick="openLightbox(1)">View</button>
-                    </div>
-                </div>
-                <div class="gallery-item" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="200">
-                    <img src="./images (1).jpg" alt="Gallery Image 3" class="gallery-img">
-                    <div class="gallery-overlay">
-                        <button class="lightbox-trigger" onclick="openLightbox(2)">View</button>
-                    </div>
-                </div>
-                <div class="gallery-item" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="300">
-                    <img src="./images.jpg" alt="Gallery Image 4" class="gallery-img">
-                    <div class="gallery-overlay">
-                        <button class="lightbox-trigger" onclick="openLightbox(3)">View</button>
-                    </div>
-                </div>
-                <div class="gallery-item" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="400">
-                    <img src="./IMG_20230422_142756.jpg" alt="Gallery Image 5" class="gallery-img">
-                    <div class="gallery-overlay">
-                        <button class="lightbox-trigger" onclick="openLightbox(4)">View</button>
-                    </div>
-                </div>
-                <div class="gallery-item" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="500">
-                    <img src="./wr-960.webp" alt="Gallery Image 6" class="gallery-img">
-                    <div class="gallery-overlay">
-                        <button class="lightbox-trigger" onclick="openLightbox(5)">View</button>
-                    </div>
-                </div>
+
             </div>
         </div>
     </section>
@@ -201,6 +211,8 @@
             </div>
         </div>
     </section>
+
+   
 
     <!-- FOOTER -->
     <footer class="footer">
